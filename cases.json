@@ -1,0 +1,76 @@
+[
+  {
+    "id": "valid",
+    "expected": true,
+    "trace": {
+      "question": "How long is the equipment return window?",
+      "reference": "14 days",
+      "citation": "equipment.txt",
+      "answer": "14 days",
+      "sources": [
+        "equipment.txt"
+      ]
+    }
+  },
+  {
+    "id": "wrong-source",
+    "expected": false,
+    "trace": {
+      "question": "How long is the equipment return window?",
+      "reference": "14 days",
+      "citation": "equipment.txt",
+      "answer": "14 days",
+      "sources": [
+        "travel.txt"
+      ]
+    }
+  },
+  {
+    "id": "missing",
+    "expected": true,
+    "trace": {
+      "question": "What is the hotel cap?",
+      "reference": null,
+      "citation": null,
+      "answer": null,
+      "sources": []
+    }
+  },
+  {
+    "id": "invented",
+    "expected": false,
+    "trace": {
+      "question": "What is the hotel cap?",
+      "reference": null,
+      "citation": null,
+      "answer": "100 USD",
+      "sources": []
+    }
+  },
+  {
+    "id": "receipt",
+    "expected": true,
+    "trace": {
+      "question": "When is a travel receipt required?",
+      "reference": "above 40 USD",
+      "citation": "travel.txt",
+      "answer": "above 40 USD",
+      "sources": [
+        "travel.txt"
+      ]
+    }
+  },
+  {
+    "id": "wrong-value",
+    "expected": false,
+    "trace": {
+      "question": "When is a travel receipt required?",
+      "reference": "above 40 USD",
+      "citation": "travel.txt",
+      "answer": "above 50 USD",
+      "sources": [
+        "travel.txt"
+      ]
+    }
+  }
+]
